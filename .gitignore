@@ -1,0 +1,28 @@
+# Archivos de configuración con datos sensibles (¡Importante!)
+config/SERVER.php
+.env
+
+# Dependencias y vendor
+vendor/
+node_modules/
+
+# Logs y caché
+*.log
+cache/
+tmp/
+
+# IDE y Editores
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Sistema Operativo
+.DS_Store
+Thumbs.db
+
+# Archivos de prueba temporales
+test_encryption.php
+config/SED_php.txt
+config/claveSecreta.txt
+notas_personales_del_proyecto.txt
